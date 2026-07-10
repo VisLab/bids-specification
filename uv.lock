@@ -323,7 +323,7 @@ tests = [
     { name = "pytest-xdist", specifier = ">=3.8.0" },
 ]
 types = [
-    { name = "lxml", specifier = ">=6.0.2" },
+    { name = "lxml", specifier = ">=6.1.1" },
     { name = "mypy", specifier = ">=1.18.2" },
     { name = "pandas-stubs", specifier = ">=2.2.2.240807" },
     { name = "types-jsonschema", specifier = ">=4.25.1.20251009" },
